@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* first section */
+#text {
+    height: 100vh;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: linear-gradient(98deg, #000, #ffffffb8);
+    color: #fff;
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
+
+#text span {
+    color: #000000c2;
+    font-size: 60px;
+}
+
+#text .see_btn {
+    width: 240px;
+    background-color: #efefef6c;
+    border: 8px solid #fff;
+    border-radius: 10px;
+    padding: 20px;
+    color: #ffffff;
+    font-family: Georgia, Times, 'Times New Roman', serif;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+#text .see_btn:hover {
+    background-image: linear-gradient(130deg, #000, #efefef6c, #fff);
+    color: #00000091;
+}
+
+/* home work section */
+#homework {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(98deg, #ffffffad, #000);
+}
+
+#homework input {
+    width: 350px;
+    padding: 10px;
+    position: relative;
+    background-color: #efefef95;
+    border: 8px solid #fff;
+    border-radius: 7px;
+
+}
+
+#homework input::placeholder {
+    color: #505d65a9;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+}
+
+#homework .see_password .icon_change {
+    border: none;
+    background-color: #efefef00;
+    font-size: 20px;
+    position: absolute;
+    bottom: -338px;
+    left: 450px;
+}
+
+#homework .img_change .bulb {
+    width: 200px;
+    padding: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    color: #fff;
+    border: 5px solid #fff;
+    background: #efefef95;
+    border-radius: 5px;
+}
+
+#homework .img_change .bulb:hover {
+    color: #00000092;
+    background-image: linear-gradient(140deg, #fff, #efefef95, #000);
+}
